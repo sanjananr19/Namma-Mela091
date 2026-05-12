@@ -9,9 +9,9 @@ Built using Jetpack Compose, Room DB, and Generative AI, Namma-Mela provides an 
 ## Core Features & User Flow
 
 * 🎭 Tonight's Play: Displays dynamic digital posters, titles, play durations, and showtimes using high-performance image loading.
-* 👥 Cast List:** Offers a visual lineup highlighting the lead actors, comedians, and singers for the evening's performance.
-* 💺 Grid-Based Seat Map:** A robust, state-managed grid layout that allows users to view live row availability and simulate seat reservations instantly.
-* 🗣️ Fan Wall:** A community interaction space where audience members can leave "Applause" (comments) and feedback for the performing artists after the curtains close.
+* 👥 Cast List: Offers a visual lineup highlighting the lead actors, comedians, and singers for the evening's performance.
+* 💺 Grid-Based Seat Map: A robust, state-managed grid layout that allows users to view live row availability and simulate seat reservations instantly.
+* 🗣️ Fan Wall: A community interaction space where audience members can leave "Applause" (comments) and feedback for the performing artists after the curtains close.
 
 
 
